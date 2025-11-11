@@ -1,0 +1,96 @@
+.container{
+  background-color: white;
+  padding: 7em;
+}
+
+.title{
+  font-family: 'Manta Style', sans-serif;
+  color: var(--roxo-escuro);
+  text-align: center;
+  font-size: 32px;
+}
+
+.description{
+  color: var(--roxo-escuro);
+  text-align: center;
+  margin-top: 1em;
+  width: 60%;
+  margin: 1em auto 0 auto;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.highlight{
+  color: var(--roxo-medio);
+}
+
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  margin-top: 3em;
+  justify-content: center;
+  padding: 0 1em;
+}
+
+
+.card {
+  background: linear-gradient(135deg, var(--roxo-medio) 0%, var(--roxo-escuro) 100%);
+  border-radius: 20px;
+  padding: 2em;
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.cardTitle {
+  font-family: 'Manta Style', sans-serif;
+  color: var(--cinza-claro);
+  font-size: 28px;
+  margin-bottom: 0.8em;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.cardDescription {
+  color: white;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: center;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .cards {
+    gap: 1.5em;
+  }
+  
+  .card {
+    min-width: 100%;
+    padding: 1.5em;
+  }
+  
+  .cardTitle {
+    font-size: 24px;
+  }
+  
+  .cardDescription {
+    font-size: 15px;
+  }
+}

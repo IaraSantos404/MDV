@@ -1,0 +1,29 @@
+.header{
+  background-color: var(--roxo-escuro);
+  font-family: mon;
+}
+
+.header > div{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  width: 90%;
+  margin: auto;
+}
+
+.logo{
+  width: 85px;
+}
+
+.menu{
+  display: flex;
+  gap: 60px;
+  list-style: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.menu li a{
+  color: var(--cinza-claro);
+  text-decoration: none;
+}

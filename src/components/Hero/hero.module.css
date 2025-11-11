@@ -1,0 +1,25 @@
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 90vh;
+}
+
+.imageContainer img{
+  width: 35em;
+}
+
+.content{
+  color: var(--roxo-escuro);
+
+}
+
+.title{
+  font-family: "Manta Style", sans-serif;
+  font-size: 36px;
+}
+
+.description{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22x;
+}

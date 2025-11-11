@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+@font-face {
+  font-family: "Manta Style";
+  src: url("./fonts/Manta Style2.ttf") format("truetype");
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --roxo-escuro: #3A004F;
+  --roxo-medio: #7606A3;
+  --verde: #00B380;
+  --cinza-claro: #E7E2DF;
+}
+
+body{
+  background: var(--cinza-claro);
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--cinza-claro);
+  background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-medio));
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+} */
